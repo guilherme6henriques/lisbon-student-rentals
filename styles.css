@@ -946,7 +946,6 @@ img { display: block; max-width: 100%; }
 .contact-card-wa .contact-icon { color: #25D366; }
 .contact-card-label { font-size: 0.78rem; font-weight: 600; text-transform: uppercase; letter-spacing: 0.06em; color: var(--text-secondary); margin-bottom: 3px; }
 .contact-card-value { font-size: 1rem; font-weight: 600; color: var(--text-primary); }
-
 /* === Reviews === */
 .reviews-section {
   margin-top: 3rem;

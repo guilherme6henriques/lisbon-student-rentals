@@ -886,7 +886,7 @@ function renderContact() {
   app.innerHTML = `
     <div class="contact-page">
       <h2>${t ? 'Contacto' : 'Contact'}</h2>
-      <p class="contact-intro">${t ? 'Tens alguma questão sobre os quartos ou queres fazer uma reserva? Fala connosco por e-mail ou WhatsApp.' : 'Have a question about the rooms or want to book? Reach out by email or WhatsApp.'}</p>
+      <p class="contact-intro">${t ? 'Tens alguma questão sobre os quartos ou queres fazer uma reserva? Fala connosco por e-mail, WhatsApp ou marca uma reunião.' : 'Have a question about the rooms or want to book? Reach out by email or WhatsApp, or book a meeting.'}</p>
       <div class="contact-options">
         <a href="mailto:matildersbarros@gmail.com" class="contact-card">
           <div class="contact-icon">
@@ -904,6 +904,15 @@ function renderContact() {
           <div class="contact-card-body">
             <div class="contact-card-label">WhatsApp</div>
             <div class="contact-card-value">+351 924 488 081</div>
+          </div>
+        </a>
+        <a href="https://calendar.app.google/9VfGWXGZYaH5rveJ6" target="_blank" rel="noopener" class="contact-card">
+          <div class="contact-icon">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg>
+          </div>
+          <div class="contact-card-body">
+            <div class="contact-card-label">${t ? 'Reunião' : 'Meeting'}</div>
+            <div class="contact-card-value">${t ? 'Marca uma reunião comigo' : 'Meet with me'}</div>
           </div>
         </a>
       </div>
