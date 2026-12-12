@@ -227,6 +227,7 @@ const data = {
         commonDesc: { en: "3rd floor · 4 bedrooms for students/young workers · 1 Kitchen · 1 Bathroom · 1 Washroom", pt: "3.º Andar · 4 quartos para estudantes ou jovens trabalhadores · 1 Cozinha · 1 Casa de banho · 1 Lavabo" },
         landlordNotice: { en: "The landlord has his private space in the attic and stays there frequently — the kitchen and bathroom are shared.", pt: "O senhorio tem o seu espaço privado no sótão e fica lá frequentemente — a cozinha e a casa de banho são partilhadas." },
         commonPhotos: getImagePaths("AR3AZC", 5),
+        commonVideo: "uScpk4T7P7A",
         rooms: [
           { id: "1Q", code: "AR3A1Q", label: { en: "Room 1", pt: "Quarto 1" }, price: 500,
             bills: { en: "All bills included <br> The room includes a pillow, a duvet, bed sheets, and a towel. <br> It is lockable for your privacy.", pt: "Todas as contas incluídas. <br> O quarto inclui uma almofada, um edredão, lençóis de cama e uma toalha. <br> Tem fechadura para sua privacidade." },
