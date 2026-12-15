@@ -151,7 +151,7 @@ const data = {
           { id: "2Q", code: "AR0A2Q", label: { en: "Room 2", pt: "Quarto 2" }, price: 660,
             bills: { en: "All bills included <br> The room includes a pillow, a duvet, bed sheets, and a towel. <br> It is lockable for your privacy.", pt: "Todas as contas incluídas. <br> O quarto inclui uma almofada, um edredão, lençóis de cama e uma toalha. <br> Tem fechadura para sua privacidade." },
             thumb: `Images/AR0A2Q1F.jpg`, photos: getImagePaths("AR0A2Q", 5),
-            description: { en: "", pt: "" }, availableFrom: "01/01/2027", bookedFrom: "01/08/2026", bookedUntil: "01/01/2027" },
+            description: { en: "", pt: "" }, availableFrom: "18/12/2026", bookedFrom: "01/08/2026", bookedUntil: "18/12/2026" },
           { id: "3Q", code: "AR0A3Q", label: { en: "Room 3", pt: "Quarto 3" }, price: 590,
             bills: { en: "All bills included <br> The room includes a pillow, a duvet, bed sheets, and a towel. <br> It is lockable for your privacy.", pt: "Todas as contas incluídas. <br> O quarto inclui uma almofada, um edredão, lençóis de cama e uma toalha. <br> Tem fechadura para sua privacidade." },
             thumb: `Images/AR0A3Q1F.jpg`, photos: getImagePaths("AR0A3Q", 5),
@@ -237,16 +237,16 @@ const data = {
             bills: { en: "All bills included <br> The room includes a pillow, a duvet, bed sheets, and a towel. <br> It is lockable for your privacy.", pt: "Todas as contas incluídas. <br> O quarto inclui uma almofada, um edredão, lençóis de cama e uma toalha. <br> Tem fechadura para sua privacidade." },
             thumb: `Images/AR3A2Q1F.jpg`, photos: getImagePaths("AR3A2Q", 6),
             video: "8DXgqW5Sw1U",
-            description: { en: "", pt: "" }, availableFrom: "01/01/2027", bookedFrom: "01/09/2026", bookedUntil: "31/12/2026" },
+            description: { en: "", pt: "" }, availableFrom: "17/12/2026", bookedFrom: "01/09/2026", bookedUntil: "17/12/2026" },
           { id: "3Q", code: "AR3A3Q", label: { en: "Room 3", pt: "Quarto 3" }, price: 580,
             bills: { en: "All bills included <br> The room includes a pillow, a duvet, bed sheets, and a towel. <br> It is lockable for your privacy.", pt: "Todas as contas incluídas. <br> O quarto inclui uma almofada, um edredão, lençóis de cama e uma toalha. <br> Tem fechadura para sua privacidade." },
             thumb: `Images/AR3A3Q1F.jpg`, photos: getImagePaths("AR3A3Q", 6),
-            description: { en: "", pt: "" }, availableFrom: "16/07/2027", bookedFrom: "20/01/2027", bookedUntil: "16/07/2027" },
+            description: { en: "", pt: "" }, availableFrom: "21/12/2026", bookedFrom: "20/01/2027", bookedUntil: "16/07/2027" },
           { id: "4Q", code: "AR3A4Q", label: { en: "Room 4", pt: "Quarto 4" }, price: 580,
             bills: { en: "All bills included <br> The room includes a pillow, a duvet, bed sheets, and a towel. <br> It is lockable for your privacy.", pt: "Todas as contas incluídas. <br> O quarto inclui uma almofada, um edredão, lençóis de cama e uma toalha. <br> Tem fechadura para sua privacidade." },
             thumb: `Images/AR3A4Q1F.jpeg`, photos: getImagePaths2("AR3A4Q", 5),
             video: "7sFUxUvuGdw",
-            description: { en: "", pt: "" }, availableFrom: "01/02/2027", bookedFrom: "01/09/2026", bookedUntil: "31/01/2027" }
+            description: { en: "", pt: "" }, availableFrom: "18/12/2026", bookedFrom: "01/09/2026", bookedUntil: "18/12/2026" }
         ]
       }
     ]
